@@ -24,7 +24,7 @@ component vga_test is
 
     v_sync      :  OUT  STD_LOGIC;  --vertical sync pulse --场同步信号，和VGA外设通信用
 
-    r, g, b     : out STD_LOGIC_VECTOR(2 downto 0) --颜色输出，和VGA外设通信用
+    red, green, blue     : out STD_LOGIC_VECTOR(2 downto 0) --颜色输出，和VGA外设通信用
 
    ); 
 
