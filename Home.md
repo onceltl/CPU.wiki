@@ -18,7 +18,7 @@ component vga_test is
 
     write_enable   : IN STD_LOGIC;  --写入使能，为高电平时候能写入。
 
-    write_char  : IN STD_LOGIC_VECTOR(15 downto 0); --写入的字符
+    write_char  : IN STD_LOGIC_VECTOR(8 downto 0); --写入的字符
 
     h_sync      :  OUT  STD_LOGIC;  --horiztonal sync pulse --行同步信号，和VGA外设通信用
 
