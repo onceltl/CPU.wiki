@@ -4,7 +4,7 @@ Welcome to the CPU wiki!
 
 ## VGA顶层模块
 
-简介：通过clk信号不断的扫描输出屏幕。写入的字符即为在屏幕上按顺序显示。
+简介：通过clk信号不断的扫描输出屏幕。写入的字符即为在屏幕上按顺序显示。其中把一些不可见字符改为了特定操作(00001000表示backspace.)
 
 component vga_test is
 
